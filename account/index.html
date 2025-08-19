@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canava Ecommerce</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&#038;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="../img/logo.svg" alt="">
+
+        </div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="../index.html">Home</a>
+
+                </li>
+                <li>
+                    <a href="../shop/index.html">Shop</a>
+
+                </li>
+                <li>
+                    <a href="../account/index.html">My Account</a>
+
+                </li>
+
+                <li>
+                    <a href="../login/index.html" class="log">Login</a>
+
+                </li>
+
+                <li>
+                    <a href="../product/index.html">
+                        <i class="fa-solid fa-bag-shopping shop"></i>
+
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <div class="icon">
+
+            <i class="fa-solid fa-bars nav"></i>
+
+        </div>
+    </header>
+    <section>
+        <div class="background postion">
+            <div class="row  align-items-center   ">
+                <div class="col-md-6">
+                    <div class="text">
+                        <h5 class="text-primary">Welcome Back</h5>
+                        <h1 class="fw-bold">Manage Your Account & Track Your Orders</h1>
+                        <h2 class="mb-3">Your Dashboard is Ready</h2>
+                        <p class="lead">From updating your profile to checking your latest purchases, everything you need is just a click away. Stay organized, stay in control.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="image">
+                        <img src="img/home-img.png" class="w-100" alt="">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="account  postion">
+            <div class="row">
+                <div class="col-12">
+                    <div class="d-flex align-items-start">
+                        <div class="nav flex-column nav-pills me-3" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+                            <button class="nav-link active" id="v-pills-home-tab" data-bs-toggle="pill" data-bs-target="#v-pills-home" type="button" role="tab" aria-controls="v-pills-home" aria-selected="true">
+                    <i class="fa-solid fa-chart-line" style="color: white; margin-right: 10px;"></i>Dashboard
+                </button>
+                            <button class="nav-link" id="v-pills-order-tab" data-bs-toggle="pill" data-bs-target="#v-pills-order" type="button" role="tab" aria-controls="v-pills-order" aria-selected="false">
+                    <i class="fa-brands fa-first-order" style="color: white; margin-right: 10px;"></i>Ordered
+                </button>
+                            <button class="nav-link" id="v-pills-profile-tab" data-bs-toggle="pill" data-bs-target="#v-pills-profile" type="button" role="tab" aria-controls="v-pills-profile" aria-selected="false">
+                    <i class="fa-solid fa-user" style="color: white; margin-right: 10px;"></i>Update Profile
+                </button>
+                            <button class="nav-link" id="v-pills-address-tab" data-bs-toggle="pill" data-bs-target="#v-pills-address" type="button" role="tab" aria-controls="v-pills-address" aria-selected="false">
+                    <i class="fa-solid fa-location-dot" style="color: white; margin-right: 10px;"></i>My Address
+                </button>
+                            <button class="nav-link" id="v-pills-password-tab" data-bs-toggle="pill" data-bs-target="#v-pills-password" type="button" role="tab" aria-controls="v-pills-password" aria-selected="false">
+                    <i class="fa-solid fa-lock" style="color: white; margin-right: 10px;"></i>Change Password
+                </button>
+                            <button class="nav-link" id="v-pills-logout-tab" data-bs-toggle="pill" data-bs-target="#v-pills-logout" type="button" role="tab" aria-controls="v-pills-logout" aria-selected="false">
+                    <i class="fa-solid fa-arrow-right-from-bracket" style="color: white; margin-right: 10px;"></i>Logout
+                </button>
+                        </div>
+
+                        <div class="tab-content" id="v-pills-tabContent">
+                            <div class="tab-pane fade show active" id="v-pills-home" role="tabpanel" aria-labelledby="v-pills-home-tab">
+                                <h4 class="large-text">📊 Dashboard</h4>
+                                <p class="large-text">Welcome to your Dashboard!</p>
+                                <p class="large-text">Active orders: 5 orders.</p>
+                                <p class="large-text">Total orders this month: 12 orders.</p>
+                                <p class="large-text">Account status: Active and ready to use.</p>
+                                <p class="large-text">Last order shipped: Yesterday at 3:00 PM.</p>
+                                <p class="large-text">Sales stats: 10% increase this week.</p>
+                            </div>
+                            <div class="tab-pane fade" id="v-pills-order" role="tabpanel" aria-labelledby="v-pills-order-tab">
+                                <h4 class="large-text">🛒 Ordered</h4>
+                                <p class="large-text">View all your previous orders here.</p>
+                                <p class="large-text">Total orders placed: 15 orders.</p>
+                                <p class="large-text">Pending orders: 3 awaiting processing.</p>
+                                <p class="large-text">Shipped orders: 10 successfully delivered.</p>
+                                <p class="large-text">Latest order: Placed on August 18, 2025.</p>
+                                <p class="large-text">Track your shipment: Click here for details.</p>
+                            </div>
+                            <div class="tab-pane fade" id="v-pills-profile" role="tabpanel" aria-labelledby="v-pills-profile-tab">
+                                <h4 class="large-text">👤 Update Profile</h4>
+                                <p class="large-text">Manage your personal information here.</p>
+                                <p class="large-text">Update your full name for account records.</p>
+                                <p class="large-text">Change your email address as needed.</p>
+                                <p class="large-text">Add or edit your phone number.</p>
+                                <p class="large-text">Profile last updated: August 10, 2025.</p>
+                                <p class="large-text">Click 'Save' to apply changes.</p>
+                            </div>
+                            <div class="tab-pane fade" id="v-pills-address" role="tabpanel" aria-labelledby="v-pills-address-tab">
+                                <h4 class="large-text">📍 My Address</h4>
+                                <p class="large-text">Manage your shipping addresses here.</p>
+                                <p class="large-text">Saved addresses: 2 registered.</p>
+                                <p class="large-text">Default address: 123 Main St, City.</p>
+                                <p class="large-text">Add a new address for deliveries.</p>
+                                <p class="large-text">Edit or remove existing addresses.</p>
+                                <p class="large-text">Last updated: August 15, 2025.</p>
+                            </div>
+                            <div class="tab-pane fade" id="v-pills-password" role="tabpanel" aria-labelledby="v-pills-password-tab">
+                                <h4 class="large-text">🔐 Change Password</h4>
+                                <p class="large-text">Update your account password securely.</p>
+                                <p class="large-text">Enter your current password first.</p>
+                                <p class="large-text">Choose a new strong password.</p>
+                                <p class="large-text">Confirm your new password.</p>
+                                <p class="large-text">Password strength: Must be 8+ characters.</p>
+                                <p class="large-text">Click 'Update' to save changes.</p>
+                            </div>
+                            <div class="tab-pane fade" id="v-pills-logout" role="tabpanel" aria-labelledby="v-pills-logout-tab">
+                                <h4 class="large-text">🚪 Logout</h4>
+                                <p class="large-text">Ready to sign out of your account?</p>
+                                <p class="large-text">Your session will be securely ended.</p>
+                                <p class="large-text">Active sessions: 1 (this device).</p>
+                                <p class="large-text">Last login: August 19, 2025, 3:00 PM.</p>
+                                <p class="large-text">Click below to confirm logout.</p>
+                                <button class="btn btn-danger mt-2 btn-large">Sign Out</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+        </div>
+        <div class="three postion">
+            <div class="row">
+                <!-- تكرار للمنتجات داخل الأعمدة -->
+                <div class="col-md-3">
+                    <div class="box">
+                        <div class="frist">
+                            <h4>Hot Releases</h4>
+                        </div>
+                        <div class="second">
+                            <div class="box details_box p-2 d-flex align-items-center">
+                                <div class="image">
+                                    <img src="../img/shoes.png" style="width: 100px; background-color: #eeee; padding: 10px; border-radius: 10px;" alt="Shoes">
+                                </div>
+                                <div class="text ms-2">
+                                    <h4>Nike Shose</h4>
+                                    <h4>$180 <del><span>$300</span></del></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="second">
+                            <div class="box details_box p-2 d-flex align-items-center">
+                                <div class="image">
+                                    <img src="../img/shoes5.png" style="width: 100px; background-color: #eeee; padding: 10px; border-radius: 10px;" alt="Shoes">
+                                </div>
+                                <div class="text ms-2">
+                                    <h4>Adidas Shose</h4>
+                                    <h4>$180 <del><span>$300</span></del></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- باقي الأعمدة بنفس التنسيق -->
+                <div class="col-md-3">
+                    <div class="box">
+                        <div class="frist">
+                            <h4>Deals & Outlet</h4>
+                        </div>
+                        <div class="second">
+                            <div class="box details_box p-2 d-flex align-items-center">
+                                <div class="image">
+                                    <img src="../img/shoes1.png" style="width: 100px; background-color: #eeee; padding: 10px; border-radius: 10px;" alt="Shoes">
+                                </div>
+                                <div class="text ms-2">
+                                    <h4>Puma Shose</h4>
+                                    <h4>$180 <del><span>$300</span></del></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="second">
+                            <div class="box details_box p-2 d-flex align-items-center">
+                                <div class="image">
+                                    <img src="../img/shoes6.png" style="width: 100px; background-color: #eeee; padding: 10px; border-radius: 10px;" alt="Shoes">
+                                </div>
+                                <div class="text ms-2">
+                                    <h4>Adidas Shose</h4>
+                                    <h4>$180 <del><span>$300</span></del></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- باقي الأعمدة بنفس الشكل -->
+                <div class="col-md-3">
+                    <div class="box">
+                        <div class="frist">
+                            <h4>Top Selling</h4>
+                        </div>
+                        <div class="second">
+                            <div class="box details_box p-2 d-flex align-items-center">
+                                <div class="image">
+                                    <img src="../img/shoes2.png" style="width: 100px; background-color: #eeee; padding: 10px; border-radius: 10px;" alt="Shoes">
+                                </div>
+                                <div class="text ms-2">
+                                    <h4>Puma Shose</h4>
+                                    <h4>$180 <del><span>$300</span></del></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="second">
+                            <div class="box details_box p-2 d-flex align-items-center">
+                                <div class="image">
+                                    <img src="../img/shoes8.png" style="width: 100px; background-color: #eeee; padding: 10px; border-radius: 10px;" alt="Shoes">
+                                </div>
+                                <div class="text ms-2">
+                                    <h4>Nike Shose</h4>
+                                    <h4>$180 <del><span>$300</span></del></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="box">
+                        <div class="frist">
+                            <h4>Trendy</h4>
+                        </div>
+                        <div class="second">
+                            <div class="box details_box p-2 d-flex align-items-center">
+                                <div class="image">
+                                    <img src="../img/shoes3.png" style="width: 100px; background-color: #eeee; padding: 10px; border-radius: 10px;" alt="Shoes">
+                                </div>
+                                <div class="text ms-2">
+                                    <h4>Adidas Shose</h4>
+                                    <h4>$180 <del><span>$300</span></del></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div class="second">
+                            <div class="box details_box p-2 d-flex align-items-center">
+                                <div class="image">
+                                    <img src="../img/showcase-img-9.jpg" style="width: 100px; background-color: #eeee; padding: 10px; border-radius: 10px;" alt="Shoes">
+                                </div>
+                                <div class="text ms-2">
+                                    <h4>News Shirts</h4>
+                                    <h4>$180 <del><span>$300</span></del></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="signup postion  ">
+            <div class="row">
+                <div class="col-md-4">
+                    <h4><i class="fa-solid fa-envelope" style="color: black;margin-right: 10px;"></i>Sign Up To Newsletter</h4>
+
+                </div>
+                <div class="col-md-4">
+                    <h5>...and recive $25 Cupponm for frist shopinng</h5>
+                </div>
+                <div class="col-md-4">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Your Email">
+                        <span class="input-group-text bg-dark text-light">Subscripe</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+    </section>
+    <footer class="postion">
+        <div class="row">
+            <div class="row">
+                <!-- معلومات التواصل -->
+                <div class="col-md-6">
+                    <div class="contact mb-2 bg-light p-4 rounded shadow-sm">
+                        <h4 class="mb-3 text-danger">📞 Contact</h4>
+
+                        <div class="mb-2">
+                            <h5 class="mb-1">📍 Address:</h5>
+                            <p>123 Main Street, Port Said, Egypt</p>
+                        </div>
+
+                        <div class="mb-2">
+                            <h5 class="mb-1">📱 Phone:</h5>
+                            <p>+20 123 456 7890</p>
+                        </div>
+
+                        <div class="mb-2">
+                            <h5 class="mb-1">⏰ Hours:</h5>
+                            <p>Sat–Thu: 9am – 6pm</p>
+                        </div>
+
+                        <div class="mb-2">
+                            <h5 class="mb-1">📧 Email:</h5>
+                            <p>omar@example.com</p>
+                        </div>
+
+                        <div>
+                            <h5 class="mb-1">🔗 Follow Me:</h5>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#" class="text-decoration-none text-dark"><i class="fab fa-facebook"></i> Facebook</a>
+                                <a href="#" class="text-decoration-none text-dark"><i class="fab fa-instagram"></i> Instagram</a>
+                                <a href="#" class="text-decoration-none text-dark"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                                <a href="#" class="text-decoration-none text-dark"><i class="fab fa-twitter"></i> Twitter</a>
+                                <a href="#" class="text-decoration-none text-dark"><i class="fab fa-youtube"></i> YouTube</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- روابط إضافية -->
+                <div class="col-md-6">
+                    <div class="quick-links bg-light p-4 rounded shadow-sm">
+                        <h4 class="mb-3 text-primary">🔗 Quick Links</h4>
+                        <ul class="list-unstyled">
+                            <!-- قسم الموقع -->
+                            <li><a href="#" class="text-dark text-decoration-none">🏠 Home</a></li>
+                            <li><a href="#" class="text-dark text-decoration-none">📄 About Us</a></li>
+                            <li><a href="#" class="text-dark text-decoration-none">🛍️ Services</a></li>
+                            <li><a href="#" class="text-dark text-decoration-none">💼 Careers</a></li>
+                            <li><a href="#" class="text-dark text-decoration-none">❓ FAQs</a></li>
+                            <li><a href="#" class="text-dark text-decoration-none">📃 Terms & Conditions</a></li>
+                            <li><a href="#" class="text-dark text-decoration-none">🔒 Privacy Policy</a></li>
+
+                            <hr>
+
+                            <!-- قسم الحساب -->
+                            <li><a href="#" class="text-dark text-decoration-none">🧾 Sign Up</a></li>
+                            <li><a href="#" class="text-dark text-decoration-none">🔑 Login</a></li>
+
+                            <hr>
+
+                            <!-- قسم التسوق -->
+                            <li><a href="#" class="text-dark text-decoration-none">🛒 View Cart</a></li>
+                            <li><a href="#" class="text-dark text-decoration-none">📦 Track My Order</a></li>
+                            <li><a href="#" class="text-dark text-decoration-none">🧾 Order Shopping</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <!-- sweet alert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- bootstarp -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js " integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q " crossorigin="anonymous "></script>
+    <script src="../main.js "></script>
+
+</body>
+
+</html>
